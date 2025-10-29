@@ -1,0 +1,6 @@
+{
+  "fault_log_bucket": "datasphere-aws-fault-logs",
+  "fault_summary_bucket": "datasphere-aws-fault-summary",
+  "sns_topic_arn": "arn:aws:sns:us-east-1:123456789012:AWSOutageAlerts",
+  "poll_interval_minutes": 60
+}
